@@ -25,6 +25,7 @@ Currently working on applied AI @ NVIDIA.
 I received my graduate training in statistics and engineering at Duke University under Mark Borsuk, graduating in 2020. I was awarded full-funding fellowships by the NSF ([IGERT, 2014](https://czo-archive.criticalzone.org/calhoun/news/story/duke-phd-students-win-2-year-igert-fellowships/)) and NASA ([NESSF, 2017](https://cce.nasa.gov/cgi-bin/terrestrial_ecology/pi_list.pl?projType=project&progID=2&projID=4037)) with additional support from Amazon and NVIDIA. My research focused on developing graphical models for high-dimensional spatial data, with applications in engineering, ecology, and the environment.
 
 
+{% comment %}
 {% capture personal_info %}
 - I was hard of hearing in my early life, and spent most of my childhood in speech therapy.
 - I started college at Valley City State University and later studied at Macalester College for physics. 
@@ -35,6 +36,7 @@ I received my graduate training in statistics and engineering at Duke University
 {% endcapture %}
 
 {% include collapsible.liquid title="Personal trivia" content=personal_info %}
+{% endcomment %}
 
 </div>
 <div class="about-intro__visual">
